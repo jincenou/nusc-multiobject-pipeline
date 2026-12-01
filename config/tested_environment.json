@@ -1,0 +1,16 @@
+{
+  "note": "Observed local validation environment, not a lockfile or clean-install guarantee. Upstream working-tree modifications are not captured by commit IDs.",
+  "scene": {
+    "torch": "2.0.1+cu118",
+    "numpy": "1.24.4",
+    "scipy": "1.15.3",
+    "Pillow": "12.3.0",
+    "nuscenes-devkit": "1.2.0",
+    "PyYAML": "6.0.3",
+    "nerfstudio_commit": "e6f7e4e509b828a952d8584b7165f7844711ecb2",
+    "splatad_rasterizer_commit": "6e31ad766d39e0c33f9034a2ed772d51364b2343"
+  },
+  "hasim_adapter_commit": "b88e4ea55b11a824d36b11bc1f7b2c023ea3496b",
+  "hardware": "RTX 4090, CUDA architecture 8.9",
+  "human": "Separate Grid4D environment with matching depth-diff-gaussian-rasterization and hash-grid extensions"
+}

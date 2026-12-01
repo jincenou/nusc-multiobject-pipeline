@@ -1,0 +1,1434 @@
+[
+  {
+    "path": "capture_groups.py",
+    "sha256": "cf438df7a57777ab3db2a238cfe5b4500970995e38955058fc6a2ba8cbf28f83"
+  },
+  {
+    "path": "source_masks.py",
+    "sha256": "efc8d5fac2fb319b18f3e4e6650a0965457a67f3ed628e43899d35b81cd3d5a7"
+  },
+  {
+    "path": "object_subsets.py",
+    "sha256": "8411813932152776ed893ada322924abe2dcacb56ec7c48f6416eaba964e0418"
+  },
+  {
+    "path": "temporal_subsets.py",
+    "sha256": "71e451bdca0eccefefcdfdf41e83578b413b79a3c4625c55bf6c5037b9318d2a"
+  },
+  {
+    "path": "local_edit_composition.py",
+    "sha256": "a72db487400b167b0a994cf6debd70fed10b14730d6891cd7a36264fdfd77a69"
+  },
+  {
+    "path": "native.py",
+    "sha256": "ddc1810119f6b00baa39d4c2dd6004cedfba7611ca4d4e12aeef9aa4df1de206"
+  },
+  {
+    "path": "rigid_evidence.py",
+    "sha256": "6604e861a92c0ede704c66dbefbd2b5c360297db969200138f34efa5ec2f3620"
+  },
+  {
+    "path": "delta_subsets.py",
+    "sha256": "7d6a7f0e1b473a16fd665290aaaec839fd8c271cb649b3d357c60d9579257ace"
+  },
+  {
+    "path": "image_geometry.py",
+    "sha256": "d04417d1341c17b906fe6a443b6a57d4c507b2a1fca6bc286ee2a23c28223075"
+  },
+  {
+    "path": "editing_envelope.py",
+    "sha256": "e9285c1fb9f9d8f0b189f74ab9ce4208b56b1c77327c69fcb9cb1deec9b795f2"
+  },
+  {
+    "path": "human_selection.py",
+    "sha256": "ca0726ab545b24d8c21ffe60e39131666ae4fe5e65e6462d6cc57ac34eaf8854"
+  },
+  {
+    "path": "tools/native_support_selection.py",
+    "sha256": "502b1bc2845ebe9739f2a0ca335e7514ea60e8de023d1c4e5a3e2b0fd3b04a57"
+  },
+  {
+    "path": "tools/build_random_sixcam_gallery.py",
+    "sha256": "8ce1be2a9f633b1b0547261937fa80ddff1d7334a46f0a964673513d513719dd"
+  },
+  {
+    "path": "tools/review_full_timeline_humans.py",
+    "sha256": "7a8f1c39a2d18e407f2037fca9a06279efa141f7ba062ffb9ec2d1a199e4685b"
+  },
+  {
+    "path": "tools/review_continuation_scene.py",
+    "sha256": "4ee72adf3d32efdad03cb6520bf02c2ade5fd4ddc3b8763681cda49902c4d8f1"
+  },
+  {
+    "path": "tools/render_object_subsets_v9.py",
+    "sha256": "7f3aa75814001ddb34b3ca05cd5a05f2b7b3b43d7df461918f3815a805c2cf89"
+  },
+  {
+    "path": "tools/verify_batch_publication.py",
+    "sha256": "39f0bf8fc0273576b80a54ee5568cdbc306cd91f7d60b38fc514bd3c83524abd"
+  },
+  {
+    "path": "tools/review_source_alternates.py",
+    "sha256": "c5e92788f2037a41b84755fc2af83c217a4406fbe80c341e4dd3632c5828bf8e"
+  },
+  {
+    "path": "tools/resume_waiting_shared_gpu_queues.py",
+    "sha256": "7b562f9032f5cdd2b70c994b272dd9c814490e4270691dc4483cb0a978f75796"
+  },
+  {
+    "path": "tools/prepare_versioned_publication.py",
+    "sha256": "96b7a5bd8131767a821a9d443328d5b86361ede4316d1545e6a9fff80d06ed24"
+  },
+  {
+    "path": "tools/plan_prepared_asset_pilots.py",
+    "sha256": "4b77f9db6357d4a460e5928f18c65f1e8d80e1505022c56ead6cc48cacdfbc23"
+  },
+  {
+    "path": "tools/resume_reconstruction_after_drain.py",
+    "sha256": "3cb2c9a42cae43dce425cd5920c4566645221d9cead1df0f974f67ab4417513b"
+  },
+  {
+    "path": "tools/build_fresh_source_inputs.py",
+    "sha256": "b4771d69a34c506506fc35c32dad94df1b1c116c7e14ae449dd12d11abc4ac21"
+  },
+  {
+    "path": "tools/deduplicate_artifacts.py",
+    "sha256": "3b39e9424fd8400861665c03032b24f6727a32a7f8dedf741c232f5140d401fe"
+  },
+  {
+    "path": "tools/sample_rigid_diagnostics.py",
+    "sha256": "7a4eeae5c866c66242c0adf348f92d30a855df6ed6db4f156816ce2243ea133c"
+  },
+  {
+    "path": "tools/qwen_source_screening.py",
+    "sha256": "bddfa2e88e6ae416e6a06a589c327d1a3e92f030689385138722d71887695046"
+  },
+  {
+    "path": "tools/audit_reconstruction.py",
+    "sha256": "fce5c0c6f43dc67f247d8587dc48539a14f80c9d0f8f5fc53ec2973a2a182636"
+  },
+  {
+    "path": "tools/follow_capacity_bindings.py",
+    "sha256": "8c33fbfbaa5ce9e2478e5301873c0926d947b69da56b01b88321f2f69f1dd9e1"
+  },
+  {
+    "path": "tools/audit_subset_locality.py",
+    "sha256": "546cc48a15228d668e83d2303a165a82e7458fa27c616c76580c09162354c76e"
+  },
+  {
+    "path": "tools/revise_raw_multiobject_demos.py",
+    "sha256": "8edfbd36bbef49cbd85a16f34e6a6beec0401f9f21eaf940a7e32a9ee1daed1a"
+  },
+  {
+    "path": "tools/full_frame_inventory.py",
+    "sha256": "0c4f47ac9f1b62a9a88458b864791635aea5ddb9d30c65f0d6ad3d9f0d8cd4ce"
+  },
+  {
+    "path": "tools/migrate_full_combination_request.py",
+    "sha256": "78f942165aef4a05071b798f9b49b0bfff19e93a74e47015d64cf54198c37121"
+  },
+  {
+    "path": "tools/prepare_rigid_dimension_variant.py",
+    "sha256": "09de7fb540cc6547c34802f85e5bec1080a8a13f85f2453e6734ab7bf86f1fcb"
+  },
+  {
+    "path": "tools/audit_full_timeline_humans.py",
+    "sha256": "9218003ba47418be6425167c0e9980b4c4b5e27dea89f3f9d7b69c92ca513a8c"
+  },
+  {
+    "path": "tools/manage_qwen_screening_replicas.py",
+    "sha256": "6c7dd804b2180f083846d44642e549c2b9b0ed041d0ae6fbba384dd4b6e7804e"
+  },
+  {
+    "path": "tools/scene_asset_readiness.py",
+    "sha256": "190760e08a21674fbb9831d8c5563e5453ee140d84272d2fa6b994b9be9f71f7"
+  },
+  {
+    "path": "tools/capacity_generation_adoption.py",
+    "sha256": "c95cd5756affb7577d88aef43028c76a653ecb24232847d5bbc2b51661a1f58e"
+  },
+  {
+    "path": "tools/run_capacity_fresh_queue.py",
+    "sha256": "9cd5c19a65f4c3363e4c310c38ae599a879a1f88c761f0a823bc421febe14fb0"
+  },
+  {
+    "path": "tools/reuse_rendered_asset_representatives.py",
+    "sha256": "00862f54a1bd429f4b374553629268d25f29a21ef8bc0554b02546d59fd44c20"
+  },
+  {
+    "path": "tools/diagnose_owner_residual.py",
+    "sha256": "a7ae5e8fa5cf016d74f915ac0c943d3d3ab2ed33a6c5236fc0e22e9dd522a442"
+  },
+  {
+    "path": "tools/publish_reviewed.py",
+    "sha256": "8e8fded17cd625ab53d217abb2b83ad9ebaffb10a8fe1fb492b33cdc538154e2"
+  },
+  {
+    "path": "tools/prepare_full_timeline_masks.py",
+    "sha256": "a8b10903f49bf2ac7391043af304cf771acc4744e7cdc8b5bb77b656ebd10a01"
+  },
+  {
+    "path": "tools/render_memory_capacity.py",
+    "sha256": "91b0386baf5ddb6b12640cdc3053c0283731fa8d1510121ea04f1cffbe09d20c"
+  },
+  {
+    "path": "tools/migrate_final_dataset.py",
+    "sha256": "12340ce58331d19fdcdb8b23189a1660516bc29d45e9d29f089c8990290aa6b9"
+  },
+  {
+    "path": "tools/select_complex_environment.py",
+    "sha256": "1479301eed6faa28f8f3b6fe4c1c41a8134cdb325e0afa7f5091504363fb116a"
+  },
+  {
+    "path": "tools/capture_queue_revocation.py",
+    "sha256": "5413bcedd42d549264844b4b2b1627ab366ca95003867fcaaa21653cc0e45a29"
+  },
+  {
+    "path": "tools/run_registered_asset_batch.py",
+    "sha256": "161212ff9d08c6aaa5913c164187ffca5c5c64705a19af9b3825d2fea9bb5c17"
+  },
+  {
+    "path": "tools/render_asset_exposure_experiment.py",
+    "sha256": "ce07d43f2d2b3be45cbc875b77bc2d64efd1d02bfb56d8520d2450ef0239fa3d"
+  },
+  {
+    "path": "tools/scene_exclusions.py",
+    "sha256": "d966839d72971e842b0ba2c3277569a5e341319d6d2c96c6f466df4c03cfb3d4"
+  },
+  {
+    "path": "tools/package_reviewed_supplement.py",
+    "sha256": "e585090ab05041259d381f2f50e6b48f4002710b9c31e10bcac88cee8453a464"
+  },
+  {
+    "path": "tools/scene_heading_overrides.py",
+    "sha256": "9ed8d9cba6d9f17bfd18b2da4eca95b2f4ceeab04e7733b459e229d16686c688"
+  },
+  {
+    "path": "tools/prepare_supplement_batch.py",
+    "sha256": "60dc0cba2c3e86d43e7e34607415f016baa1f2365b13aa74ef427fc9aa72bf07"
+  },
+  {
+    "path": "tools/audit_human_silhouettes.py",
+    "sha256": "fed814b0254b752d0e7a87e7100e045027228b1efef1d16530deff09e939677d"
+  },
+  {
+    "path": "tools/raw_source_candidate_policy.py",
+    "sha256": "c77505750505be0bf5c5f3db77b5e4c10e160bac1b170a76809db3e016713bfc"
+  },
+  {
+    "path": "tools/audit_candidates.py",
+    "sha256": "c79376372325b2ea743d77db23675d747ddb14215b3a54aabac8b892dddc985a"
+  },
+  {
+    "path": "tools/run_gpu_followup.py",
+    "sha256": "d95b6bf3a19b4a820a9cc1fc85f7823a4e6f4ef0ad79b76f2cb992ab0741fe76"
+  },
+  {
+    "path": "tools/source_obstacle_policy.py",
+    "sha256": "3ef64bd7a0bb53feabada41b9fbaf29ad0f3661fc01bbb8ca9ff98cc35c73093"
+  },
+  {
+    "path": "tools/shared_render_capacity_guard.py",
+    "sha256": "d4201b2f552cc5fcb1e2acc8aabb64b098ead079c6301547f319ed73c049b9d9"
+  },
+  {
+    "path": "tools/check_source_masks_batch.py",
+    "sha256": "7e81f3b0beaa57ae5b124cf2abcf85881338d51638c7024097ba1f5b183c5490"
+  },
+  {
+    "path": "tools/batch_service.py",
+    "sha256": "49473ed1094b07834553fa8b9d300fdfafb98b83c557371b7ef8908a4b556259"
+  },
+  {
+    "path": "tools/export_human_motion.py",
+    "sha256": "27c76df92210a2c4e5e77e19f040d2786c1fb95e1ec8ae3835237c7387ac915b"
+  },
+  {
+    "path": "tools/recover_rigid_references.py",
+    "sha256": "b136033385b21f04464368cc850882f690ea046dc43aaea4e7c8d82c6c388840"
+  },
+  {
+    "path": "tools/build_asset_temporal_gallery.py",
+    "sha256": "543b92f33d6f759e7b496e5f0bf881d41cd4c27c7f6d7ef02616a88f5148b6fb"
+  },
+  {
+    "path": "tools/export_restored_pair_archive.py",
+    "sha256": "24989bcc2fe820e785d9b4c3d9237e2778b89064082b095794a7ae9690f02259"
+  },
+  {
+    "path": "tools/numbered_snapshots.py",
+    "sha256": "edbf492ad50a11541e69c793807401bb4d32ee0d0157c1e94f7825cd52845dea"
+  },
+  {
+    "path": "tools/summarize_production_quality.py",
+    "sha256": "3ccb7ac99e782d77fc3cdd27e7699c57d3a741db4d26e767698b0d725cd36cac"
+  },
+  {
+    "path": "tools/prepare_timeline_review_packets.py",
+    "sha256": "d9ca06fe06ebaeee35b9a9173655ca42172fecc084b7ba990325f6121aa6f6a3"
+  },
+  {
+    "path": "tools/package_reactivation_asset.py",
+    "sha256": "80c68325eea7bb9db52b55056081642681bc30ac8d87844da14445d03f0cb8d5"
+  },
+  {
+    "path": "tools/render_object_subsets_v6.py",
+    "sha256": "f7e72bb24e5c356dc15d6a4e462fb22722c3ce9d88f53034d21650b825b61cab"
+  },
+  {
+    "path": "tools/scan_batch50_full_timelines.py",
+    "sha256": "2962673ffdda5830f872a7161c04d05d018966c54e1ec9f54cd6f1e62127947a"
+  },
+  {
+    "path": "tools/build_automatic_capture_admission.py",
+    "sha256": "b218387d26fd555e2feccb8e82d9034afdca1053bce4b7f950cf842a8590ec14"
+  },
+  {
+    "path": "tools/audit_published_temporal_contract.py",
+    "sha256": "03fbe1fd3c30dc72909efd4290ffc2577ba450f570600bdd26cc89d781291eb4"
+  },
+  {
+    "path": "tools/reconstruction_queue.py",
+    "sha256": "853690737a9c78a23fae160196fe58ea603aacced8f43c551783053c3dd483eb"
+  },
+  {
+    "path": "tools/continue_prepared_scenes.py",
+    "sha256": "4a57de87661b6f35d87bc01894853ea37fedf2af2d48818b61b2bf2f1ed2d50b"
+  },
+  {
+    "path": "tools/bind_source_masks.py",
+    "sha256": "ded9bde4925d365dc5929f55e2894c2bb8ba7116ee0c1968f0c4a52cac526ff1"
+  },
+  {
+    "path": "tools/generation_cohort.py",
+    "sha256": "8ae2670c61136eb419d6956eb0ae8ec0687e4c036ca645d23cfc82ecc3864f5f"
+  },
+  {
+    "path": "tools/probe_native.py",
+    "sha256": "de33b4b1b1cc10054d522028767d362ab0d7825c4e7d025527d977e37b6e1962"
+  },
+  {
+    "path": "tools/render_object_subsets.py",
+    "sha256": "10982f33992995467ed2be86a282bd39b71826ce7fd2a5919cc34880eeba4b3e"
+  },
+  {
+    "path": "tools/run_supplement_ready_queue.py",
+    "sha256": "c1c6e5a6258cd3a2f00b63fcb6e353c08057223ad9725307f622332e7d88223a"
+  },
+  {
+    "path": "tools/prepare_weather_extension.py",
+    "sha256": "43e30bee945f9c869b9eb525bdb97884ff5a207f4e4587a66afc5345fe95e39d"
+  },
+  {
+    "path": "tools/probe_full_frame_recovery.py",
+    "sha256": "05a4f06f3ff93387f47c0b371a3de0676c840b9a94f54738d955209fd165a815"
+  },
+  {
+    "path": "tools/rebind_manifest_sources.py",
+    "sha256": "a79f8ffd304699637f665c60af7272c0ce4339a9abe25961e4a2d96f1afe8e8c"
+  },
+  {
+    "path": "tools/build_production_quality_gallery.py",
+    "sha256": "69df82de7e817c77a5dfc498428f991ccd2f13cdcecb2ca2d793d6219e07d343"
+  },
+  {
+    "path": "tools/record_timeline_member_review.py",
+    "sha256": "8bf59866f539cbeabd4e6d8cb9d7985707d84bd2cdc3856d9234ed9902ea5b71"
+  },
+  {
+    "path": "tools/finalize_raw_demo_round2.py",
+    "sha256": "5ca69e2bb701db56bcad9e93af5f0448dea0ea0fc43666eacedb2c37cb817639"
+  },
+  {
+    "path": "tools/review_local_envelope.py",
+    "sha256": "287b68603a1927d09829e0fa50f9c52dd8b1b46b5dcf9e8ca3378fb580a32cac"
+  },
+  {
+    "path": "tools/run_supplement_batch.py",
+    "sha256": "90b412aaabcbadbc22acf23d877b8dbb35d72e045de05bfc13ab783b22ae4fe1"
+  },
+  {
+    "path": "tools/propose_reviewed_short_clips.py",
+    "sha256": "f87e5e0cd665ee7014d052bd71f46f7aca292497d0f4b55848ab2a93df9c8238"
+  },
+  {
+    "path": "tools/bind_fresh_asset_batch.py",
+    "sha256": "37caa99baed90c4e2505941f67913e4aa297773e24c5afaa0951816d2a63fe2b"
+  },
+  {
+    "path": "tools/audit_prepared_physical_contract.py",
+    "sha256": "a1bc183d1a7317748178af3b1612d4e60e9eaed63e9b5d8244b3d959b0bc72d6"
+  },
+  {
+    "path": "tools/build_object_outcome_ledger.py",
+    "sha256": "0dec4b3349dade59ad0a0890d87b0fbdeb5b76e6ae683085c71695f178d4cde8"
+  },
+  {
+    "path": "tools/index_verified_fresh_inputs.py",
+    "sha256": "480491565a022fb803bea7600818958ae3fc9ae974b2b00ae3993822f16cdbec"
+  },
+  {
+    "path": "tools/one_group_per_capture.py",
+    "sha256": "36426507241e71c21295b12bf86a61ff33429b541f4a8dbb94c715602ef6765d"
+  },
+  {
+    "path": "tools/index_planned_temporal.py",
+    "sha256": "51d01793710096206074fb5e49ed14e383bc76770c498ae6c171417ee423d6cf"
+  },
+  {
+    "path": "tools/verify_publication_wait_handoff.py",
+    "sha256": "5025e5d8056d5ac5659172bda32707a9290f79dcbe42cd53edffc786ac40e150"
+  },
+  {
+    "path": "tools/capture_execution_membership.py",
+    "sha256": "ca70a5db5021a809dec4e95da31b4714d6b7b356537d53d63e8d142a0915be14"
+  },
+  {
+    "path": "tools/review_full_timeline_sources.py",
+    "sha256": "dfe00afa9240b6a85e4f27d7fca4350f08a09722f52d251a676e34a18764e877"
+  },
+  {
+    "path": "tools/reconcile_existing_preparation.py",
+    "sha256": "afb81a3f6e74a22f1342201cacf7f8671e30ded80b3130f09f5c3916dafd68a1"
+  },
+  {
+    "path": "tools/finalize_existing_ready_queue.py",
+    "sha256": "127777b7b42db443369639c724e7894036dd821bac36ec1d25f469712d2ffe8d"
+  },
+  {
+    "path": "tools/render_object_subsets_v7.py",
+    "sha256": "4c2cc3e438afed4bc2f71c0f171988b19ec9a71d5763810eed38b8362ac64df9"
+  },
+  {
+    "path": "tools/insertion_signal_policy.py",
+    "sha256": "526d02d8c4f026f974bdf5c1d77eef00c65139b748a8c04bc70dad0f2c811e22"
+  },
+  {
+    "path": "tools/render_object_subsets_v8.py",
+    "sha256": "c287ca60a7c986110518fa0b49ffc55e4828d7be95dc96205e72e40865a8dcc2"
+  },
+  {
+    "path": "tools/baked_human_runtime.py",
+    "sha256": "73bbc62f79181ca4376a2e5d7e52b29f0909a3bb1494476dccf698f622980c4b"
+  },
+  {
+    "path": "tools/rigid_episode_index.py",
+    "sha256": "525c3526c51175c523cec1caba7660ea92b833d3458fcca88b455ba8ebaf4a5b"
+  },
+  {
+    "path": "tools/report_manual_screening_batch.py",
+    "sha256": "6f78461972e926a1c75bd96bbd328946cfb64e4c0250c6fa4087770d0c2449f7"
+  },
+  {
+    "path": "tools/asset_version_exclusions.py",
+    "sha256": "d3d87cc865b972f3e2d7cecf3c87c0078974802d5fde25a14eaf39f5ebc6ea79"
+  },
+  {
+    "path": "tools/vehicle_source_scale_policy.py",
+    "sha256": "13bd266c5cb0fe5dbc339cb16f5a72d80bf95625c350bf262e290e1efbc6ba24"
+  },
+  {
+    "path": "tools/build_rigid_sequence_detail_gallery.py",
+    "sha256": "d3c99d3301f944c80bf71d36c9a9ab6e4c6ccc86166cdd65e523b9f6b3eada46"
+  },
+  {
+    "path": "tools/record_full_timeline_mask_review.py",
+    "sha256": "7b36690ae25b2739f4b42d479df54e3102a5bae5e5f941088820473bfe7a1733"
+  },
+  {
+    "path": "tools/prepare_human_pilot.py",
+    "sha256": "7fc789d7a3960600afa4a85e9ac722d04d6b5e6cf31939eab91aaa64ee2f353e"
+  },
+  {
+    "path": "tools/audit_scene_asset_coverage.py",
+    "sha256": "39896949ec1ec1b8bf98c6157390f6486270a0845a5aeca4e24d4e439332e171"
+  },
+  {
+    "path": "tools/run_local_source_triage.py",
+    "sha256": "1673263cdd40729c0da8bc5836095d5db488cb5fa11287ebdb065ef64a9d0336"
+  },
+  {
+    "path": "tools/build_batch_geometry_gallery.py",
+    "sha256": "4a7c2d439e7b087d4af572ca7b47ffe018eb6beef64825cdeae13e816efbfc51"
+  },
+  {
+    "path": "tools/prepare_reviewed_rigid_clip.py",
+    "sha256": "e62ac9a071020a74c5449e0320c332078c38a62ea4c24e9f81cf0f6d3fc8dd86"
+  },
+  {
+    "path": "tools/verify_human_diagnostics.py",
+    "sha256": "4e84bbdcc5aa6ca9a3bb7523f4e38396e2f6089bc71aa7711b00fa9c29647c80"
+  },
+  {
+    "path": "tools/verify_reviewed_human_clip.py",
+    "sha256": "a3a3815a62eed44a752e40f40a44eded8a4f6b68bce69a7616a0cd8a6320e122"
+  },
+  {
+    "path": "tools/manual_raw_screening.py",
+    "sha256": "67c4587bb254b429f77bc5a478159a7e8bbb1a769f7545ce87ff20c58105eb7f"
+  },
+  {
+    "path": "tools/follow_masks_capacity_queue.py",
+    "sha256": "400a8c1ed8f18acc191899a4132b8caa0a9d661384fed8176fa662c78725c4c1"
+  },
+  {
+    "path": "tools/insertion_signal_policy_v2.py",
+    "sha256": "6c3df12ad8d349126e09806c216eadae50044e34add926ec97d195f776a76ce1"
+  },
+  {
+    "path": "tools/resume_scene_service.py",
+    "sha256": "c08e459cbd12c093773f096e54cbb445f57a3eac4c36b86e1db0a202661a1105"
+  },
+  {
+    "path": "tools/manual_mask_review.py",
+    "sha256": "7da36d8af815a897330c3854de48738201e7d2a5b8717a1fa9720af4c9e98844"
+  },
+  {
+    "path": "tools/prepare_reactivation_assets.py",
+    "sha256": "3ab50f2fbefec2e79980f1df004f089a68fd997e8bf136c6899600f08e3e4a28"
+  },
+  {
+    "path": "tools/diagnose_static_ownership.py",
+    "sha256": "2bd5691d04d490e62f9c485c4c6de4e09a3c585e0caeda85e8c14f71072af19a"
+  },
+  {
+    "path": "tools/train_degraded_reconstruction.py",
+    "sha256": "80b15803211c94575cfcb02c741f9d4244b42b6050d29d000ecf83df5c81d075"
+  },
+  {
+    "path": "tools/monitor_prepared_pilots.py",
+    "sha256": "86331f122938ab48f089e54f7587363091e5c46f95cc71f692de183bdc2c7574"
+  },
+  {
+    "path": "tools/review_publication_snapshot.py",
+    "sha256": "813cc4972b283f8639c51450b18f791742e8a7a1346f0484859cda4862e1be16"
+  },
+  {
+    "path": "tools/launch_supplement_registration_pilots.py",
+    "sha256": "991b8d3d508128c75b8af0b9ee2bd14d1777a79113f56da7dde88ad17d28744e"
+  },
+  {
+    "path": "tools/capture_hold_evidence.py",
+    "sha256": "2bd5997e3fe3e75112b44603d4ff4b1d15605d9104ba6452c65600a54a27f4a2"
+  },
+  {
+    "path": "tools/reconcile_legacy_closeout.py",
+    "sha256": "f3c5fcf4b599172b061d027fe6593b777846144af1645da00700cb06a5a74905"
+  },
+  {
+    "path": "tools/prepare_reviewed_human_bindings.py",
+    "sha256": "5a02b8fd9080ace3f6a882f9775fd5667c6b01195db5e275e6c5bf994e7f9e3f"
+  },
+  {
+    "path": "tools/prepare_human_reuse_review.py",
+    "sha256": "8055015dd9d8873d4b1fedb6765b4aa6711eb4e72e5fdbe9661c3dd407cd48e7"
+  },
+  {
+    "path": "tools/continue_unified_scene_deltas.py",
+    "sha256": "e5f0df3bac69e5035c7e83036353d751aa3bc7211cd4694b69614268faf57869"
+  },
+  {
+    "path": "tools/scene_pair_service.py",
+    "sha256": "46c973e55c3cac1ff70883036c15acde2f174355a81acba832e015b7859da03a"
+  },
+  {
+    "path": "tools/continue_after_preparation.py",
+    "sha256": "17811ccfaa4c9e2cfd4d5033ba2cc6a2a175fdd5dd8f49763ad3be145da75f67"
+  },
+  {
+    "path": "tools/index_object_visibility.py",
+    "sha256": "874d8ef72e8eab32c7e321c133dd29225e3e54e310b6ab6b51c63d2682f62f4f"
+  },
+  {
+    "path": "tools/insert_reviewed_supplement_batch.py",
+    "sha256": "1ed0f550b16538a0976478604717263a14c8269c572bad43b3fc79fc602f895b"
+  },
+  {
+    "path": "tools/reuse_registered_obstacle_plans.py",
+    "sha256": "9221916894c4c89e7b2d17ce50a592a70df71ae06c184807e0f1dff10dfb3b82"
+  },
+  {
+    "path": "tools/snapshot_rigid_bindings.py",
+    "sha256": "890a40787651566f45b36784411e0b927ac9df6c64f8d7043a726e0cbb0dcabe"
+  },
+  {
+    "path": "tools/real_instance_identity.py",
+    "sha256": "acf6681b80dd4ddf3ae9b43a45c954531065e6b91a4963d1e1647557e8f5363b"
+  },
+  {
+    "path": "tools/verify_reviewed_rigid_clip.py",
+    "sha256": "62755e3ee06172339813b626f866200617864a3d068692866640c39a7b9e682a"
+  },
+  {
+    "path": "tools/fit_supplement_batch.py",
+    "sha256": "7beb3cbcb3de3ddac6ca23fac3627be6d5f8c383d8bf667b0b88da98afd7fbd7"
+  },
+  {
+    "path": "tools/degraded_render_contract.py",
+    "sha256": "04a3797c445424d9b7a865811ccd27763ba04bdbe4854c17356fa48344c77a92"
+  },
+  {
+    "path": "tools/render_degraded_subsets.py",
+    "sha256": "4a1f0797bb8e618acd3992ffe7954d80a6f5dd649911ec5833c0814259931d6e"
+  },
+  {
+    "path": "tools/prepare_continuation_publication.py",
+    "sha256": "15d2d7cc7d72ade3b6ae30b89041a49127b40d00b68a9b5766c491f227020efa"
+  },
+  {
+    "path": "tools/prepare_human_diagnostic_queue.py",
+    "sha256": "00332da0ab4678cf52eb9c1ad046f7a0c1261f7435dce6169a4c6ea9058670f1"
+  },
+  {
+    "path": "tools/publish_supplement_assets.py",
+    "sha256": "5469ef6cee122533523678522514e7656653d524d15d6ed4ba65068e75bc1a68"
+  },
+  {
+    "path": "tools/audit_checkpoint_reuse.py",
+    "sha256": "632428946f75f1e78e8150877f683fab24a69b938e3459b0193235efdaab9854"
+  },
+  {
+    "path": "tools/merge_prepared_scene_versions.py",
+    "sha256": "1cf78f74772330c53ad6cf74475d8b455f69c26046fcc93a510ba560c30248cc"
+  },
+  {
+    "path": "tools/freeze_reviewed_supplement.py",
+    "sha256": "40d6e453fea03cd41db118c445bf45045038817f4cee1abda9b8a48bfbc28472"
+  },
+  {
+    "path": "tools/recover_legacy_asset_tracks.py",
+    "sha256": "484f9261f0f1ec8e982fe4a336f11780b7d88b73dbc78884a901307da1a3e579"
+  },
+  {
+    "path": "tools/recover_historical_recipes.py",
+    "sha256": "6637871e4646e1232f75f6c962db1a2f0e8f3092c9dbb63f297490845c239b6b"
+  },
+  {
+    "path": "tools/save_completed_rigid_batch.py",
+    "sha256": "01b86f9767ba91f7482b738b54e73cf3f189780eff16b98cf40e599dc7affe75"
+  },
+  {
+    "path": "tools/gpu_reservations.py",
+    "sha256": "b58d6a36d4abc0c43fce79f70276532558197a1f7caac4c4d46b5fd92f33871d"
+  },
+  {
+    "path": "tools/audit_production.py",
+    "sha256": "bef507c62dae0be9cffcdf44b5f92d339f9e32e9905a614d50e9529ea20f527e"
+  },
+  {
+    "path": "tools/segment_asset_supplement.py",
+    "sha256": "f5bb74fad3d98b8d9f42186b01b4e09371e7914c8da7e60207f6f978e9d621e4"
+  },
+  {
+    "path": "tools/write_automatic_geometry_reviews.py",
+    "sha256": "f71d6c381124041b275cb84e10ba2f48f5c4acff6e54e630245c94b49ca91b31"
+  },
+  {
+    "path": "tools/freeze_rigid_source_decisions.py",
+    "sha256": "074816075fab99bf0b77b725204369adbf08fe85c8110d6e3bd48b43b2f62cd5"
+  },
+  {
+    "path": "tools/audit_raw_human_intake.py",
+    "sha256": "d1090c32667fa5a1758a568cd571045a824d752a1408fc8fc890690bc9f1d0ae"
+  },
+  {
+    "path": "tools/audit_published_signal_distribution.py",
+    "sha256": "f881a3b6edbac05f28f5af9fd4fcb062d9b61fdad8ad201a76a1e9c0c20362f9"
+  },
+  {
+    "path": "tools/review_gallery.py",
+    "sha256": "4cf02d5f8c641f8b01ac9c9d003457e035868bf7e60d6f61777388b0dc085cb2"
+  },
+  {
+    "path": "tools/render_supplement_assets.py",
+    "sha256": "3fec460fb8a81069544d94783f52a141107587168338a640bb9793d52f75b2c7"
+  },
+  {
+    "path": "tools/plan_all_existing_assets.py",
+    "sha256": "dd4ff0cba19de179dc0bcaef8109f489e7757f318d6d99e4f97ffba9c22db09d"
+  },
+  {
+    "path": "tools/deferred_pair_validation.py",
+    "sha256": "80578db4fb0b5a0eff3c91e59842d69ab74cecdd88e51e118165737f04551767"
+  },
+  {
+    "path": "tools/reconstruct_category_trial.py",
+    "sha256": "85d42fd69d4348216e483deae4c6b66f6a2a3404b232f6beab018db37f3b4478"
+  },
+  {
+    "path": "tools/index_published_training_groups.py",
+    "sha256": "69d74a7230cfdc43a94d672df186762d3d07f2a26e96f1a8cd544d6d659c7028"
+  },
+  {
+    "path": "tools/diagnose_rigid_grounding.py",
+    "sha256": "8e5e5dab4cd7801b27c1939e2a3143942016e76f2a89dd0ee5542bf99bc47a36"
+  },
+  {
+    "path": "tools/save_completed_rigid_clip.py",
+    "sha256": "e2ece063c278a66162d61c8b01bbd4202b808dafe21871cef0888181152ba445"
+  },
+  {
+    "path": "tools/review_supplement_batch_when_ready.py",
+    "sha256": "8c56ca7aca26510844e36f36ff2d9c900696be6980fba777e936f3685888318f"
+  },
+  {
+    "path": "tools/prepare_source_screening.py",
+    "sha256": "2eac53f3eaa0d2f084b6b859d2064c085f9c7932c7e08aacfcbd788ff19f89c9"
+  },
+  {
+    "path": "tools/refresh_human_processing_handoff.py",
+    "sha256": "d0d68f52a96958fd241252aaa841f414491ebcb0522a3f35eab6b4bb0f581b17"
+  },
+  {
+    "path": "tools/supplement_library_dedup.py",
+    "sha256": "6b18a9217c6e69cf596dc91bd5555d03ac23fd283fdd0153d30e1fe100b85f6a"
+  },
+  {
+    "path": "tools/freeze_prepared_scene_packages.py",
+    "sha256": "d69163a38eb06c9d073c1a472a793998e10b1be4e73b1dc1e8e630e34739afd4"
+  },
+  {
+    "path": "tools/prepare_reconstruction.py",
+    "sha256": "1a80ba09cc7f6f6cac3fbb3ff05c1c357df9cad91f588efd4bdad80770733a87"
+  },
+  {
+    "path": "tools/capture_probe_index.py",
+    "sha256": "883859b5bb185dd89751dda15b14aa387bf5904cbe0bf183aa912a6d0a13a683"
+  },
+  {
+    "path": "tools/prepare_asset_supplement_review.py",
+    "sha256": "bc9e4e2826d01e4e653f127a0f38df7a162fa822da74cff5c26ec1c95113d790"
+  },
+  {
+    "path": "tools/final_storage_cleanup.py",
+    "sha256": "3f9304a88fabe05b4e405353bc83acd81932831b561f73b675021d50f3acedd4"
+  },
+  {
+    "path": "tools/run_prepared_asset_pilots.py",
+    "sha256": "8fa3f3a2b602ac3863eb1ad304cf6ea088c0108cc3ec7df81d559dc35a06d22b"
+  },
+  {
+    "path": "tools/report_fresh_scope_coverage.py",
+    "sha256": "e6683ad7c000a7199f9c2ddf194c0ed7313074a5b2f425fa37b2d7296267c274"
+  },
+  {
+    "path": "tools/plan_scene_delta.py",
+    "sha256": "ffe29298366e9535ce415dbc7b9bff0a5fc795d7f1dc14ce28bd7dee09119bda"
+  },
+  {
+    "path": "tools/prepare_degraded_templates.py",
+    "sha256": "376c49417d25ecd8b3c5ee3e2d9620d5e88b641e2b1537defccb0ed0c299eb1b"
+  },
+  {
+    "path": "tools/recover_terminal_fresh_postprocessing.py",
+    "sha256": "e0d2710e2cf9980b34a597ea5b33a94bfded4e41d5930e24d459374b27f20557"
+  },
+  {
+    "path": "tools/verify_transparent_support_cleanup.py",
+    "sha256": "502525f3e7b9732135ee9e240925aad6f9f7ee815d5af6308a2f9539e71b1cfc"
+  },
+  {
+    "path": "tools/source_screening_state.py",
+    "sha256": "2659305954c08a87e940e40febfd586112957818e70b1aaf6dd081be0d7f6db6"
+  },
+  {
+    "path": "tools/save_degraded_stage.py",
+    "sha256": "efa147d2c1585e819a207cad698d809ee24735905582c3ad354ee23a5ea1bfdf"
+  },
+  {
+    "path": "tools/retire_published_redundant_groups.py",
+    "sha256": "cfbf685b7aab73c8eeb2ceddecec6723c0b355e93e901bda0621991a18f59952"
+  },
+  {
+    "path": "tools/index_fresh_native_opportunities.py",
+    "sha256": "9d272ef57ce021f44602e0d635a2fa0bcf4c3227971f1de6133ccff1da74a47e"
+  },
+  {
+    "path": "tools/scan_raw_multiobject_scope.py",
+    "sha256": "edb309629e3579c7ec12e240b07e8aa32fe2e5da9e16e1a519543503f3fc8dce"
+  },
+  {
+    "path": "tools/restore_scene_pairs_when_ready.py",
+    "sha256": "6b5aa78d1a2aeae112f6da84395b67dfd91ba58b698b8c32da620381914325ea"
+  },
+  {
+    "path": "tools/render_object_subsets_v4.py",
+    "sha256": "2e0fcd9c7e262915bca9df2bef13e17a5505a7b6ed68d4afb7f892b32b7e7863"
+  },
+  {
+    "path": "tools/prepare_reviewed_human_worklist.py",
+    "sha256": "f1157e216f177eae7b64e60068d89ee138fd65e40845bb0cb40e824564fe7f58"
+  },
+  {
+    "path": "tools/build_restored_pair_gallery.py",
+    "sha256": "f22e497d723d69dc4463fe23b0be496f468e8bc0d92c97152b3c29863d300be8"
+  },
+  {
+    "path": "tools/envelope_queue.py",
+    "sha256": "eca6d07fcb80ce2b22dfb28a2810e709772e9d7e9db1c093ef14d899518d0e31"
+  },
+  {
+    "path": "tools/score_generated_geometry_batch.py",
+    "sha256": "8d6f854bb05c5dee711e733d5318d412cfe157e809fbaa5b1efe7055f768e7eb"
+  },
+  {
+    "path": "tools/review_supplement_insertions.py",
+    "sha256": "d3cba834af790185cdfc67854bd4fc945188055dd31184aa29b6022d3363a8c4"
+  },
+  {
+    "path": "tools/build_screened_asset_batch.py",
+    "sha256": "350d54af37d4991d5dc2f253b35dd18586d8d20e3b3c26dd524c3e45627496a6"
+  },
+  {
+    "path": "tools/review_expanded_pairs.py",
+    "sha256": "c195908282a1044adae4f642d989e8b883941aea30648cc21a89f037c2bbe044"
+  },
+  {
+    "path": "tools/handoff_capture_scheduler.py",
+    "sha256": "6666495b835da239d4cb8322a3f8a0b2a36bce7a6c904baf47f71155e29eb782"
+  },
+  {
+    "path": "tools/prepare_registration_review_gallery.py",
+    "sha256": "3a19c16257d53afea44615a2bb38405035c82bfb50bf5c362ee6fa2c6d1d2048"
+  },
+  {
+    "path": "tools/restore_legacy_masks.py",
+    "sha256": "cc128be0d1d24e1d0010ea7946197035b0a8c36c79b90b1cf401be0c2252ebc3"
+  },
+  {
+    "path": "tools/verify_instance_opacity.py",
+    "sha256": "70cef652ea336634966682be4614421e78d3ff1355e9c4aedfd3dd0e2a39f954"
+  },
+  {
+    "path": "tools/rigid_capture_support.py",
+    "sha256": "2f23751a03887307d77802d9625485e805f6c4f4d8ff783e96ef51c493f37cea"
+  },
+  {
+    "path": "tools/rigid_ground_constraint.py",
+    "sha256": "a81c47de91887016ffabd51b101d42c1997ff1a8b962122aee6df215e5cb8810"
+  },
+  {
+    "path": "tools/handoff_waiting_publication_queue.py",
+    "sha256": "64b10eb3255a9e33da5e0ae71425a0fefaad98b0239ef87d03b1860b16c9ccbb"
+  },
+  {
+    "path": "tools/audit_local_envelope.py",
+    "sha256": "dd5b8e385a110ef63da0220c48e2a229c1f6ebf147c7a8be9b4e409f5f4653bc"
+  },
+  {
+    "path": "tools/fresh_generation_results.py",
+    "sha256": "cf94fe868dade36697c27563ebcdbc743284b377b1127d473904ff9e74d2f411"
+  },
+  {
+    "path": "tools/validate_full_frame.py",
+    "sha256": "712ababaae1bf8aa2ff6f93fbb15595e36adb3a3d194f2514fc05e6ee2700090"
+  },
+  {
+    "path": "tools/propose_human_components.py",
+    "sha256": "938d5719e28c21d378f672dfba9517fd357ce1f2fa81529edffed587d0974021"
+  },
+  {
+    "path": "tools/render_object_subsets_v5.py",
+    "sha256": "122415b73f893de14edba9b562eb5c32dac67e7552dbc22d38bd590d5a8ef745"
+  },
+  {
+    "path": "tools/probe_degraded_native.py",
+    "sha256": "aa0e99ed0f99a8f47783237436ba101750976a7ff01db41a1747bbd67d8bdba7"
+  },
+  {
+    "path": "tools/plan_rigid_timeline_windows.py",
+    "sha256": "c2a5c9281321255d0b0252023583c50c9a0f83bd4a8d6eb8e8a57f02fbefa995"
+  },
+  {
+    "path": "tools/fit_rigid.py",
+    "sha256": "aba8c41cbdd236b9e89f9ce6ea86c962180536ed630eb20a51900dcfe2b3923e"
+  },
+  {
+    "path": "tools/render_object_subsets_v3.py",
+    "sha256": "2ac62203770a4cf6e3cc4b983641d9ee15539823e5fb107a75b7c9de6693e05c"
+  },
+  {
+    "path": "tools/prepare_rigid_pilot.py",
+    "sha256": "7cc46fbf845d2c35674b107443be887c27bbfe99e2a5e04392cef55dbc079c62"
+  },
+  {
+    "path": "tools/batch_worker.py",
+    "sha256": "ed4b8b3f08cb22557a401879b021b647024fc0dd5878a5d3e88c9750c4d03600"
+  },
+  {
+    "path": "tools/reconstruction_status.py",
+    "sha256": "b095a05aa8474cb1d6b585a4975d1553c72de87a92036604b466e92edca2ed77"
+  },
+  {
+    "path": "tools/reconstruct_supplement_single_view.py",
+    "sha256": "869af6a93f930ece224ec5fd674117965503b218a7b835307c783e1fad285e6a"
+  },
+  {
+    "path": "tools/audit_publication.py",
+    "sha256": "fb95663211012d43b3213bfc11c28bf93d8851b9b540a36bdc38fce92cdf95a3"
+  },
+  {
+    "path": "tools/report_environment_pipeline_coverage.py",
+    "sha256": "15e08b68b709ad05f88b9f6b8e3e18c70728de8ec6ca530d464adaba49fd47cb"
+  },
+  {
+    "path": "tools/retired_group.py",
+    "sha256": "59c6ccf6381aea84a92e33c0da2dbed58c4b99b678e39fb1b8c27cca92fa5195"
+  },
+  {
+    "path": "tools/expand_supplement_pairs.py",
+    "sha256": "2ef940317d334f2d3cd2207e466a0304979bb653a18f3b2415da7814cd45f00a"
+  },
+  {
+    "path": "tools/regenerate_reactivation_asset.py",
+    "sha256": "a8d363c55efff3318a12b2678c9c77d7f6093a8236172318750e09a72f7d4785"
+  },
+  {
+    "path": "tools/recover_archived_real_references.py",
+    "sha256": "69376a357e612d75686d05ee5558b40b80e4e93f9468d7076221f0e2b5d1657e"
+  },
+  {
+    "path": "tools/build_raw_multiobject_demo.py",
+    "sha256": "7dac0097d53b2310c32556e6fbe0311dbd9afe25e4e646e3b3b1a77057b92a7d"
+  },
+  {
+    "path": "tools/run_guarded_supplement.py",
+    "sha256": "4f30c41d31b4653d3a06f42de3a3ca8cc772818b1aba426ab60e3275b4898213"
+  },
+  {
+    "path": "tools/inventory.py",
+    "sha256": "540ce3a3dba21c954669a48c24445cd5a4821c528ba9d18d80539d99d8832848"
+  },
+  {
+    "path": "tools/review_books.py",
+    "sha256": "d6f0fdc6ff655995528382fcb4d750b582335b5344513307891b6c0b1898be6f"
+  },
+  {
+    "path": "tools/render_object_subsets_v2.py",
+    "sha256": "0a1412c4a860f87db10f82a048f8e6922fb81f9cb5cf15a7e66228d1e8d76e3f"
+  },
+  {
+    "path": "tools/supplement_insertion_panels.py",
+    "sha256": "b3008bbef9f44274fa4bce97dc821ef80c884432b67c21760ec4499367518d9f"
+  },
+  {
+    "path": "tools/reconstruction_audit_watch.py",
+    "sha256": "57f43eb940c470ce15172e504897074c8c88e9b47c995121d0d940f9c8c1a654"
+  },
+  {
+    "path": "tools/audit_rigid_source_recovery.py",
+    "sha256": "35235395b0f696668b6b5eb0c90109c1033e941a6a5005995526ada00d275f53"
+  },
+  {
+    "path": "tools/retire_excluded_scene.py",
+    "sha256": "0014ebc4331e307f66af62e969b97ffaf1a63a75de7fc64ad1918f7c96e2ca9a"
+  },
+  {
+    "path": "tools/report_full_timeline_masks.py",
+    "sha256": "a7b164e14806f5481dc301d10b047b823d598149a07d8e791c7f431f9d8e9e3c"
+  },
+  {
+    "path": "tools/audit_continuation_outputs.py",
+    "sha256": "b8053542da4df94c4e536aa1181ff903bf0521401832c09b05e221676c83ca1c"
+  },
+  {
+    "path": "tools/diagnose_actor_extent.py",
+    "sha256": "d6ba5185b232d8a4bf4f1542aba3fc204740ba23946f28b0e5468ef3a5c46cd4"
+  },
+  {
+    "path": "tools/train_reconstruction.py",
+    "sha256": "c0569fc20b2c9d64cd6dcd04ced02f5bed5005c3cc2f1601f8a435ffbbf4ee7f"
+  },
+  {
+    "path": "tools/review_human_component_repair.py",
+    "sha256": "32417090daca9f730d5164224c839e9b6b7fa8dd36400a270821da0cce017484"
+  },
+  {
+    "path": "tools/prepare_automatic_source_intake.py",
+    "sha256": "bf04e07e403549ec87183916631f4e6ba65896a68b7489321cd5437a2d04b0d2"
+  },
+  {
+    "path": "tools/prepare_complete_capture_review.py",
+    "sha256": "4eb1f9b2cac436e154724f311e76192f8409101dab055947f02d4d4a461e230e"
+  },
+  {
+    "path": "tools/prepare_reactivation_reconstruction.py",
+    "sha256": "65c4fb0e187b6326239500168206750cfdd846f7ede8471aa9382e694ba2f867"
+  },
+  {
+    "path": "tools/build_existing_asset_review.py",
+    "sha256": "91fcfde72e66561a25f088f6db83805ae3de6a8140e87b9b733a24a94817bc37"
+  },
+  {
+    "path": "tools/build_supplement_backlog.py",
+    "sha256": "8f6b63f5112b841d2f71fbb7a7602d17316c6fbeeb25540a87cd57251046bb53"
+  },
+  {
+    "path": "tools/diagnose_removal.py",
+    "sha256": "84bf87537055f0adc524da7c06342b19da666b1f67dbaf0d83c783481acc0efa"
+  },
+  {
+    "path": "tools/render_human_pilot.py",
+    "sha256": "19f59dafc222048b651afde65e1d30b90cd4bbebbc79f6542e50605625d1113a"
+  },
+  {
+    "path": "tools/handoff_unattempted_capacity_captures.py",
+    "sha256": "d51ea0cbb9ca2237949fa3a093834bea7f521ebdff48eff946d9781689cf1568"
+  },
+  {
+    "path": "tools/source_track_policy.py",
+    "sha256": "d0b01e51ea7680fb9f74ed94814d6aa401ec3840dd39724045556d2f0cb00251"
+  },
+  {
+    "path": "tools/export_fresh_temporal_windows.py",
+    "sha256": "101e195ae657482ebbec32ed77cb5ef6f40d3b70d015102210b307f3ac456ab8"
+  },
+  {
+    "path": "tools/assemble_full_timeline_candidates.py",
+    "sha256": "47766bd1f5de4502d9e691bd28f521eeca10078b0e5df0c49ef64dfff528aefe"
+  },
+  {
+    "path": "tools/asset_cuda_runtime.py",
+    "sha256": "b936e5387c78cb027404079dde7f54a2a2ca6ed154ef0f73200600069a69b912"
+  },
+  {
+    "path": "tools/train_reactivation_reconstruction.py",
+    "sha256": "bb739c7129359f5bee008a3883bcae5fc57c6959035f551d7ab3e61b71a1f944"
+  },
+  {
+    "path": "tools/build_cpu_dataset_delivery.py",
+    "sha256": "9236c68c3307182cf5c2e72faf2b7bd290ab0519d5315e406b75d6111c4b7786"
+  },
+  {
+    "path": "tools/batched_singleframe_execution.py",
+    "sha256": "a6f7d3e490a6bed65fdbfe2894f98d0edede65da0c9ab2104727476838c6cac6"
+  },
+  {
+    "path": "tools/benchmark_source_screening.py",
+    "sha256": "ee404c5e96d852f454b6025d6286cee60f8448959aca99622a324a2e80b68d95"
+  },
+  {
+    "path": "tools/prefill_frozen_rigid_plans.py",
+    "sha256": "cfbb34b0193a56fd14ac468f3564e00e06e112bec1aebf9c528481a8464cb818"
+  },
+  {
+    "path": "tools/refresh_local_triage_queue.py",
+    "sha256": "98716d3b6450dbb738b1981bff8e9c6f2279a2e82e3dc9292f2cf42de648d633"
+  },
+  {
+    "path": "tools/follow_capture_admission.py",
+    "sha256": "a1f892ef9b53e1523d1ea5abcbaa517309621a2e6a9fc37fa1bcff436b46217c"
+  },
+  {
+    "path": "tools/audit_environment_coverage.py",
+    "sha256": "d0be475eb50403d3a25c055abce531e4638051f34c59822ca69bbec3a7e2faa4"
+  },
+  {
+    "path": "tools/publish_production_dataset.py",
+    "sha256": "da568d3621a126670f22e07216f1a935548d0c3c10bc94528fae068da483ed90"
+  },
+  {
+    "path": "tools/plan_baked_human.py",
+    "sha256": "8cdd20690223b5cd9d47f978bedcf0f3db04d79148650283514753ca8c016e1d"
+  },
+  {
+    "path": "tools/run_rigid_dataset_pipeline.py",
+    "sha256": "1877e0a4a7ecb05370840eb140305b4f8f5a3e37beb11ef5425da79f2f1eb5d1"
+  },
+  {
+    "path": "tests/test_unattempted_capacity_handoff.py",
+    "sha256": "166fe9a3a749d9853b76ba32c295cbf5d799ea5255f16e90ae6cd1e37e80c45c"
+  },
+  {
+    "path": "tests/test_mask_correction_controls.py",
+    "sha256": "c9800ace8904d477ea20c1fcce87df859d7700f7bcb7cd03e4eae6c4a6f63631"
+  },
+  {
+    "path": "tests/test_publication_review.py",
+    "sha256": "7d697ee7e0a216129f0feafcc6ebb0c81d77023abbc5ecabd63229be4de8e11a"
+  },
+  {
+    "path": "tests/test_numbered_snapshots.py",
+    "sha256": "74e731597724468ebf6d7116ccf40d1904e9945c48510d3a6b90cc5dded81486"
+  },
+  {
+    "path": "tests/test_frozen_cpu_prefill.py",
+    "sha256": "0bd401dc539f743831f44939602f1adcc4759acdfd1a3b054cb6d5364b579412"
+  },
+  {
+    "path": "tests/test_envelope_queue.py",
+    "sha256": "e73ff6d3913024f3bbd04c7edad9deb68a6010d4e1de2536b27fd8f8c6056c03"
+  },
+  {
+    "path": "tests/test_rebind_manifest_sources.py",
+    "sha256": "b9b619f6dd658f32be355cde730acbd378ab34d69b27709b74c5914268e36a08"
+  },
+  {
+    "path": "tests/test_automatic_source_support.py",
+    "sha256": "28472e217c293bd3f5cea4d7c9fd090b930d34ba11936c1ba0fb4d2638b15a3f"
+  },
+  {
+    "path": "tests/test_asset_version_exclusions.py",
+    "sha256": "56ddeb939b06b12ade6878a18468395ff8a0525e4f320872979aae61f3885a36"
+  },
+  {
+    "path": "tests/test_rigid_dataset_pipeline.py",
+    "sha256": "d6e50c000894f0686c647900c97537cd510ea683a87d6fd0f459ded7620ce8ba"
+  },
+  {
+    "path": "tests/test_retired_group.py",
+    "sha256": "c23cff87ea40516bfe175d78780ff337a574485ab5524e6f629d2c24ec686673"
+  },
+  {
+    "path": "tests/test_fresh_generation_cohort.py",
+    "sha256": "cb3e00bc55e305f8661c2e57a8ea6618557a78f18f0e5ddcf4837724259e430c"
+  },
+  {
+    "path": "tests/test_gpu_reservations.py",
+    "sha256": "f13ed977aab31c4aaf17c0d7871e517c940e0c34e63020b59ec202d81132ed5b"
+  },
+  {
+    "path": "tests/test_single_reviewed_fit.py",
+    "sha256": "ac768c54fad41f0054721dee0440c8a9fc9b3d4a4d1cca9c646b80f44580711b"
+  },
+  {
+    "path": "tests/test_capture_visibility_retry_isolation.py",
+    "sha256": "c80e24fb11c20c7ba9f54277aa67ee89e684978799665dd80a5cea3148f54cd5"
+  },
+  {
+    "path": "tests/test_resume_waiting_shared_gpu_queues.py",
+    "sha256": "d1bc17690e13bace5afe3cb38c1efbee8dfbc1fc0bf468ac4cd7b43a8cdf8c8b"
+  },
+  {
+    "path": "tests/test_batch_mask_checks.py",
+    "sha256": "33f203a9a45af89fce1385557f00cc24b41f6200f3e7729528cddeac2b6d383e"
+  },
+  {
+    "path": "tests/test_scene_heading_overrides.py",
+    "sha256": "04113c7b852b4e86d9a2c6b818c509c6db691738f6643140ff35890a24468b38"
+  },
+  {
+    "path": "tests/test_versioned_publication.py",
+    "sha256": "b77fc9f8f8489c56b8976419fd821927c50ae72f8a481af1449e78a513b00762"
+  },
+  {
+    "path": "tests/test_capacity_generation_adoption.py",
+    "sha256": "14cfb6e8e59a2ef9fd5f118ebfbd5f7cac6b640cbb2dd49d3e2847de6110d2ce"
+  },
+  {
+    "path": "tests/test_rigid_timeline_windows.py",
+    "sha256": "71cbe0eec94453ecae4e361c8fb21868041e45a42ec7cd25b76e01362233679d"
+  },
+  {
+    "path": "tests/test_package_payload_sharing.py",
+    "sha256": "ccf550332c9476a5d2507f9a05a9cec1ccf874830119faaba654003331db73b0"
+  },
+  {
+    "path": "tests/test_geometry_pose_scoring.py",
+    "sha256": "7c6dd198d623b8306210eb9e956cf8b6e4dd168f02185ddc029d2fc02eacea01"
+  },
+  {
+    "path": "tests/test_insertion_signal_occlusion.py",
+    "sha256": "aaee9624e1a788dd317f8a2d350f3e73f56cbf0f8f86d10f57d019079a1da6aa"
+  },
+  {
+    "path": "tests/test_partial_scene_delta.py",
+    "sha256": "06a41b3f1059edd54b9bed6f93f2fc9ac9506d0f8896eed22374ec079aad6685"
+  },
+  {
+    "path": "tests/test_live_asset_issue_hold.py",
+    "sha256": "23e2d8fd3fcbeb2328e55822cca6d05e0bf1f19d705dc1436b97dc3a716c2a52"
+  },
+  {
+    "path": "tests/test_full_combination_request.py",
+    "sha256": "042c8d252b49b4e6fb2b5a9d61cdeb1986cc6f9c17d19c7c98ba644fd73396d0"
+  },
+  {
+    "path": "tests/test_continuation_publication.py",
+    "sha256": "b381f2e54f8b4e3d36ef6da667d0a1d79a23bb8964073aba4c7347bb67417fab"
+  },
+  {
+    "path": "tests/test_reconstruction_queue.py",
+    "sha256": "903041616617c539192c5d9045194d3678ca54db85cff07b3aa24fd7b6008ca2"
+  },
+  {
+    "path": "tests/test_snapshot_rigid_bindings.py",
+    "sha256": "08a5276234f82df900f82d9c6ff9ce20b8f1c2e466eb7a65a3e1b5c9e641cc7e"
+  },
+  {
+    "path": "tests/test_retire_excluded_scene.py",
+    "sha256": "6cad1dc8eb337b595236c7e73d3301d364c88652768a86ea83c2ea4b67687444"
+  },
+  {
+    "path": "tests/test_local_edit_composition.py",
+    "sha256": "542e2d44e7744cdf081b038bde0f2a75731a342cee16440850cec42e001188f8"
+  },
+  {
+    "path": "tests/test_grounding_diagnostic.py",
+    "sha256": "446749b50436605650eeda1be5a3d6b602e5292bc23413082b47537ecd733ed5"
+  },
+  {
+    "path": "tests/test_package_source_bridge.py",
+    "sha256": "ac11a253181d2e00ba1b32f6f7a3069381998000fdb1393b8d69bf76901651c4"
+  },
+  {
+    "path": "tests/test_retained_clip_publication.py",
+    "sha256": "dd4b8513368aac9a3da5d8cc14d4b3eb9f263b0f66f8759f0c00439ff1edc1f8"
+  },
+  {
+    "path": "tests/test_fresh_temporal_windows.py",
+    "sha256": "1b144815c71d907c59b47aa41b98774b28d664ec2b366ab9190c186d1a58b4d5"
+  },
+  {
+    "path": "tests/test_supplement_library_dedup.py",
+    "sha256": "572072ab785e27ecb800c75b0cb9ba58caf6c8e15319b277ce536b291bbddf0c"
+  },
+  {
+    "path": "tests/test_rigid_evidence.py",
+    "sha256": "f1c76ff92883460671f5e7066be270c4192ea84ee642f55d32dc9d1eb6154f5c"
+  },
+  {
+    "path": "tests/test_object_visibility_index.py",
+    "sha256": "f26d7d3943682198097d6232b5a34dc46feb426c017cadaeba83d0cf566ed6fe"
+  },
+  {
+    "path": "tests/test_one_group_per_capture.py",
+    "sha256": "08ef1d54ce3a29ddb3f3267fcae7d8e3bea2cf0696dda00c6473073141d313b4"
+  },
+  {
+    "path": "tests/test_shared_render_capacity_guard.py",
+    "sha256": "5145d20860b551c2b2a8087216eefdd63f6b0937d066c82689f2737b2d4efeea"
+  },
+  {
+    "path": "tests/test_existing_preparation_scope.py",
+    "sha256": "5a05a32c4407798ffc54a3446aa5e4ee1fc05f3b37e2b1628e177e8e3f805f85"
+  },
+  {
+    "path": "tests/test_object_subsets.py",
+    "sha256": "9bb3def658711648597122f76cb70a21627b51caf2f2a12bc48cdf939d579f08"
+  },
+  {
+    "path": "tests/test_scene_quality_holds.py",
+    "sha256": "abacbcf4c55099953a20be178308b4e3c5e2a2ef99aa6265a8c754e047e2e7c0"
+  },
+  {
+    "path": "tests/test_native_support_selection.py",
+    "sha256": "eadd7949debf4efffb4d8b4e03863e6439af172ed9587ff6d2c27423562ec038"
+  },
+  {
+    "path": "tests/test_editing_envelope.py",
+    "sha256": "5f792745023a553ccd31ebc88c0206d9fd40c3742ccdd87c2cee80d6dbe9ee25"
+  },
+  {
+    "path": "tests/test_human_selection.py",
+    "sha256": "e8231825721d6449f07ac403b70610d6641bae02737ea3caa02f2c63959cb858"
+  },
+  {
+    "path": "tests/test_publication_wait_handoff.py",
+    "sha256": "f6be81daf6d422280d224db2cc753ef8028bf0dec44eea953ecb7df2180a7b2f"
+  },
+  {
+    "path": "tests/test_fresh_scope_coverage.py",
+    "sha256": "150dffb92be5b1ec818a45faffa4e213159bae9f312a304f7e9d5c8fa347a604"
+  },
+  {
+    "path": "tests/test_freeze_rigid_source_decisions.py",
+    "sha256": "fef67c86c2bc617914e00396921fa30484aa0c6dd7159de2bede09254bc80448"
+  },
+  {
+    "path": "tests/test_capture_admission_followup.py",
+    "sha256": "775b1e50620a284a0b2ebefbc0c59b636151b95e6d2b80cc2a1851a10b849c9a"
+  },
+  {
+    "path": "tests/test_all_eligible_once.py",
+    "sha256": "2d14e44ca6c9b303de7d2ff45810f07624bc29c2fa02a5fc2fb378e0b862dd3e"
+  },
+  {
+    "path": "tests/test_recover_archived_real_references.py",
+    "sha256": "4f2da778afa8ec4ad1bac4608f3c12f853fb2200ba1116b75ae4916d6a0ad011"
+  },
+  {
+    "path": "tests/test_source_obstacle_subtype_review.py",
+    "sha256": "6641c00ef6bcca730fa5d7afc039fb45d112a07644b513ab6bc2ff52e9c81e38"
+  },
+  {
+    "path": "tests/test_inventory_packages.py",
+    "sha256": "22755fac1523c10a78711015513be97849c4dcd8874c55a9747decff264843d6"
+  },
+  {
+    "path": "tests/test_capture_queue_revocation.py",
+    "sha256": "c8034146189db16ae9e6f5f8fc844e5a01a2fef658d3bc29049e5b8e9f02bfe2"
+  },
+  {
+    "path": "tests/test_publication_link_limit.py",
+    "sha256": "01c95bb52d378b987a18c671c2c645ed9916a47bad50c83514af21d0763d1cc0"
+  },
+  {
+    "path": "tests/test_source_screening_pipeline.py",
+    "sha256": "045fe2b7653041b2259750d2cce6e5eed7a0e735278b6f86b6bb684599c9a00b"
+  },
+  {
+    "path": "tests/test_publish_production_dataset.py",
+    "sha256": "3d3ff68df49c2bc982f5419568b7d71f1e33dab2cdf7670aa2685e1d6c8bc6d1"
+  },
+  {
+    "path": "tests/test_completed_output_save_policy.py",
+    "sha256": "9052e56f2b1a9410c600ab5f414ad7c38e7d0bd624f84a47b509afc2c96f6e45"
+  },
+  {
+    "path": "tests/test_contracts.py",
+    "sha256": "b8042b1ccd3cc456ac5081ad526eccca6d9df922bc9680a7c010c0e213942b55"
+  },
+  {
+    "path": "tests/test_review_snapshot_incremental.py",
+    "sha256": "a82e706d6b3374ec02f3ad3585f1f386b47868e6716ba698e3fefb73eb450b50"
+  },
+  {
+    "path": "tests/test_rigid_ground_constraint.py",
+    "sha256": "36f1d55ee1317b30794306b44dfe2406f71506bf55871aed96e725a10a084fc5"
+  },
+  {
+    "path": "tests/test_source_reference_binding.py",
+    "sha256": "1540850a2b0eab971883ba5ea0d4f1a650731c50f64ccffac75655afc74f8014"
+  },
+  {
+    "path": "tests/test_subset_locality.py",
+    "sha256": "56621e716ae5c5316787ed909446c59754e2933098dc9ba4ffa8bc1f0117f77e"
+  },
+  {
+    "path": "tests/test_segmentation_no_retry_preflight.py",
+    "sha256": "1e03067e4e9c30128399fe009baf9f250aa0aec9acc05386a11be8e6acd09382"
+  },
+  {
+    "path": "tests/test_full_frame.py",
+    "sha256": "4798a1d275a747804e992228351c2bb4c4c88028ea3366ec8502346d740007f4"
+  },
+  {
+    "path": "tests/test_rigid_temporal_v2.py",
+    "sha256": "4cebe6d3f7f4d05c6b5d5d6d492d4f6a88b8b80b6597c1733505f209f0729b81"
+  },
+  {
+    "path": "tests/test_fresh_generation_results.py",
+    "sha256": "d607966d55eb0e8c9c72b036a6625ef7ec79381d218cdbd000ab4e7587c3f8f2"
+  },
+  {
+    "path": "tests/test_capacity_exit_retry.py",
+    "sha256": "0f1dbfd490e7bdf484f0ffb590a81168ed6a7b94a641d859701a954abe38f8c3"
+  },
+  {
+    "path": "tests/test_ready_queue_visibility.py",
+    "sha256": "a6c4e4104fb8a36569e81a200ec9096451a947dbd03b911d13eb4c79c20afc21"
+  },
+  {
+    "path": "tests/test_scene_asset_readiness.py",
+    "sha256": "6dd1e37a4037bc90698ba3568f0ba1ef33c149b80f1aa1a5995ba6d0e0c30b07"
+  },
+  {
+    "path": "tests/test_rigid_capture_support.py",
+    "sha256": "4f070de4c2f3655fb3940b4164b9aef9900fcff91a6f4c61fdfb0536c7af34e1"
+  },
+  {
+    "path": "tests/test_render_memory_capacity.py",
+    "sha256": "4ad718228729dd55eeb8bb76a04f2b4e30b6828a72a4c82d93f9e82d3b0bd379"
+  },
+  {
+    "path": "tests/test_rigid_dimension_variant.py",
+    "sha256": "403397f360c6e71519274df3027b0b662062e33fd0b5d6a0a046aec17fdbef7c"
+  },
+  {
+    "path": "tests/test_artifact_deduplication.py",
+    "sha256": "45d133bae4c01882a833561b19756511b0a615dfbadba4ab82c400ae1168742c"
+  },
+  {
+    "path": "tests/test_batched_singleframe_execution.py",
+    "sha256": "504b405f8e607878561ba5e4bcd1e8a3badab68536939137673825890209e73e"
+  },
+  {
+    "path": "tests/test_official_keyframe_annotation_support.py",
+    "sha256": "3e934633bd1462b853c242ec1a73129def9bfb3dfbc869e488755536c8cb3b0d"
+  },
+  {
+    "path": "tests/test_registered_asset_batch.py",
+    "sha256": "90a4bff177920bdbb1b9fbdaf6333346e471fc97f79d117ad71a73f061e455b8"
+  },
+  {
+    "path": "tests/test_save_completed_rigid_batch.py",
+    "sha256": "f210c25ebb32ef422e70d77031fd33acd90dd9ce3fd0106a762b419bb8805ac6"
+  },
+  {
+    "path": "tests/test_prepared_asset_pilots.py",
+    "sha256": "d1c85590586de3f220bdca3d3e9aa603b04870894fb9c4ff58db81a2f6163db8"
+  },
+  {
+    "path": "tests/test_geometry_cpu_execution.py",
+    "sha256": "2d86fe5226d8b026afdeccf4bb63fea32af70283381ae98d07f0ee1602bc82a0"
+  },
+  {
+    "path": "tests/test_envelope_audit.py",
+    "sha256": "5279fdc2392328f767cd76d9e27acbe1c884071ba56316847403260ad78236a4"
+  },
+  {
+    "path": "tests/test_freeze_prepared_scene_packages.py",
+    "sha256": "7238427f8ea74b83fd00f7c244d789e76e1b7e512fef0e28df29252322650bbc"
+  },
+  {
+    "path": "tests/test_delta_subsets.py",
+    "sha256": "696b7c201aaeec361750a8b97dc71f2d79f001593dfc8b01008e3b3389a0c171"
+  },
+  {
+    "path": "tests/test_prepared_scan_regression.py",
+    "sha256": "372d871811a49c98102aa389a0a24c8345bc68e8740d03a934dedfdeca3bef57"
+  },
+  {
+    "path": "tests/test_temporal_subsets.py",
+    "sha256": "807e559298a6307121ec7c2991aa3ebea08bed37597763360b7a2d6eab696396"
+  },
+  {
+    "path": "tests/test_capture_execution_membership.py",
+    "sha256": "fbc94f0d437761c85573d013185d29e02935c68c976d6df0f0c43b812e3f30cb"
+  },
+  {
+    "path": "tests/test_automatic_capture_admission.py",
+    "sha256": "2dc71a4fadffe5737886b7a7bd62c4813ba933e4656a5eb9caa6f0fddbe8b84c"
+  },
+  {
+    "path": "tests/test_pair_gpu_concurrency.py",
+    "sha256": "212d700282deeae77a8e7f23b3764c715a6e7401c53d5fdd92ce7c7429cb6782"
+  },
+  {
+    "path": "tests/test_merge_prepared_scene_versions.py",
+    "sha256": "d2f58a312bf5148ecb4eec548ce8d837c42caa6dfb914270fc7c07faa32fdf5c"
+  },
+  {
+    "path": "tests/test_baked_human_alignment.py",
+    "sha256": "81d9b922398113891dc9a52dc14af709b15bb6e646555d53eb450a37428088f7"
+  },
+  {
+    "path": "tests/test_automatic_source_admission_bridge.py",
+    "sha256": "478c4ab5577fca964e9cbb1649031151db8b3e06a4573430453cbc1082d26bf8"
+  },
+  {
+    "path": "tests/test_parallel_asset_previews.py",
+    "sha256": "8892bedd39243e97befb3e4461f54563134e98d2d0ddf641b61199682f75805f"
+  },
+  {
+    "path": "tests/test_deferred_pair_validation.py",
+    "sha256": "5396829a121356a49cce060d414484826be86315bb91c862e606cc380c48ce28"
+  },
+  {
+    "path": "experiments/full_frame_20261124/code/audit_reconstruction.py",
+    "sha256": "fce5c0c6f43dc67f247d8587dc48539a14f80c9d0f8f5fc53ec2973a2a182636"
+  },
+  {
+    "path": "experiments/full_frame_20261124/code/reconstruction_queue.py",
+    "sha256": "853690737a9c78a23fae160196fe58ea603aacced8f43c551783053c3dd483eb"
+  },
+  {
+    "path": "experiments/full_frame_20261124/code/probe_native.py",
+    "sha256": "de33b4b1b1cc10054d522028767d362ab0d7825c4e7d025527d977e37b6e1962"
+  },
+  {
+    "path": "experiments/full_frame_20261124/code/train_reconstruction.py",
+    "sha256": "c0569fc20b2c9d64cd6dcd04ced02f5bed5005c3cc2f1601f8a435ffbbf4ee7f"
+  }
+]

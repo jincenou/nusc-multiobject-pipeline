@@ -1,0 +1,18 @@
+{
+  "python": "python",
+  "paths": {
+    "project": "runtime/pipeline",
+    "nuscenes": "resources/nuScenes",
+    "hasim": "resources/Hasim_trajectory_assets",
+    "source": "resources/neurad-studio",
+    "workplace1": "resources/workplace1",
+    "workplace2": "resources/workplace2",
+    "assets": "resources/generated_asset_library"
+  },
+  "queue": "resources/queue.json",
+  "gpu_ids": [
+    0
+  ],
+  "minimum_free_gpu_mib": 30000,
+  "maximum_workers": 1
+}
